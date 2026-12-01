@@ -1,0 +1,31 @@
+# HarbourView Estates – Estate Agency Database
+
+University of Portsmouth, M40095 Data Engineering & AI – Group Coursework 1 (2026).
+
+A PostgreSQL database for a fictional estate agency: branches, agents, owners, properties for sale and rent, clients and their requirements, viewings, offers and counter-offers, price history and maintenance requests.
+
+> Private while the coursework is being marked. Teammates will be added and credited here.
+
+## Contents
+
+| Path | What it is |
+|---|---|
+| `SQL/GroupXX_cw1.txt` | Final script: CREATE TABLEs with constraints, sample data INSERTs, 4 business queries |
+| `SQL/older drafts/` | Earlier versions of the script |
+| `Sample data/` | Sample data sets (`HVE_sample_data_FINAL.sql` is the merged 448-row set) |
+| `Report/` | Snapshots of the report, assumptions and development tracker |
+
+## Running it
+
+On a fresh PostgreSQL database:
+
+```
+psql -d <database> -f "SQL/GroupXX_cw1.txt"
+```
+
+The script must run on an empty database, since the SERIAL IDs are expected to start at 1.
+
+## Team
+
+- Alex Papanastasiou
+- (teammates to be added)
