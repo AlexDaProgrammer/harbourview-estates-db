@@ -27,7 +27,7 @@ CREATE TABLE Property_Owners (
     CONSTRAINT uq_owner_email UNIQUE (Owner_Email)
 );
 
--- Clients: Stores the clients that are registered with the agenct, and contact information for them
+-- Clients: Stores the clients that are registered with the agency, and contact information for them
 
 CREATE TABLE Clients (
     Client_ID SERIAL PRIMARY KEY,
@@ -299,6 +299,9 @@ CREATE TABLE Counter_Offers (
             Counter_Offer_Status IN ('Pending', 'Accepted', 'Rejected')
         )
 );
+
+--------------------------------------------------
+--------------------------------------------------
 
 -- =====================================================================
 -- HarbourView Estates - SAMPLE DATA (INSERT statements)
@@ -918,11 +921,15 @@ INSERT INTO Maintenance (Prop_ID, Req_Date, Req_Info, Req_Status, Req_Cost, Comp
 (38, '2026-09-25', 'Balcony railing loose',                            'Completed',   210.00, '2026-10-01'),
 (39, '2026-10-28', 'Kitchen drain blocked',                            'Completed',    90.00, '2026-10-30');
 
--- HarbourView Estates - QUERIES SCRIPT
+--------------------------------------------------
+--------------------------------------------------
+
+-- HarbourView Estates: QUERIES SCRIPT
 
 --Query1:
 --Shows the property, agent and client for each viewing 
---allows the agency to see who is viewing each property and whos responsible for the meeting
+--Allows the agency to see who is viewing each property and whos responsible for the meeting
+--Business question: Which clients are viewing each property, and which agent is responsible for the viewing?
 
 SELECT
     p.Address_Line AS "Address line",
@@ -945,6 +952,8 @@ ORDER BY v.Viewing_Date, v.Viewing_Time;
 
 --Query2:
 --Shows which maintenance requests are still open and which properties have been waiting the longest
+--Bussiness question: Which maintenance requests are still open and which properties have been waiting the longest for their requests to be completed?
+
 SELECT
     m.Req_ID AS "Request ID",
     p.Prop_ID AS "Property ID",
@@ -959,8 +968,9 @@ WHERE m.Req_Status <> 'Completed'
 ORDER BY m.Req_Date ASC;
 
 --Query3:
---Finds agents that are handling more than one offer and calculates the total of all the sale offers
--- This helps the agency compare the number and value, of offers being handled by each agent
+--Finds agents that are handling more than one sale offer and calculates the total value of all the sale offers,
+--This helps the agency compare the number and value, of sale offers being handled by each agent
+--Business question: Which agents are handling more than one sale offer, and what is the total value of those sale offers?
 
 SELECT
     a.Agent_Name AS "Agent Name",
@@ -984,7 +994,8 @@ ORDER BY
 
 --Query4:
 --Calculates how much each property's price has been reduced both in pounds and as a percentage
---This lets the agency compare price reductions between property's
+--This lets the agency compare price reductions between properties
+--Business question: Which properties have had their asking price reduced and by how much in pounds and percentage?
 
 SELECT
     p.Prop_ID AS "Property ID",

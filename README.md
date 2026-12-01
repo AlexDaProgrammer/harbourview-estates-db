@@ -13,7 +13,10 @@ A PostgreSQL database for a fictional estate agency: branches, agents, owners, p
 | `SQL/Group78_cw1.txt` | Final script: CREATE TABLEs with constraints, sample data INSERTs, 4 business queries |
 | `SQL/older drafts/` | Earlier versions of the script |
 | `Sample data/` | Sample data sets (`HVE_sample_data_FINAL.sql` is the merged 448-row set) |
-| `Report/` | Snapshots of the report, assumptions and development tracker |
+| `Report/Group78_cw1.pdf` | Final report: contribution statement, entities diagram, assumptions, ERD, data dictionary, queries with output, development tracker |
+| `Report/Query outputs/` | psql output screenshots for the 4 business queries |
+| `Diagrams/` | Initial entities diagram and Crow's Foot ERD (vector PDF and PNG) |
+| `Report/*.docx` | Earlier snapshots of the report, assumptions and development tracker |
 
 ## Running it
 
