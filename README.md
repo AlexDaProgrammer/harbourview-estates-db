@@ -30,3 +30,4 @@ The script must run on an empty database, since the SERIAL IDs are expected to s
 
 - Alex Papanastasiou ([@AlexDaProgrammer](https://github.com/AlexDaProgrammer))
 - [@thisrayzixv](https://github.com/thisrayzixv)
+- [@Zk782](https://github.com/Zk782)
