@@ -4,8 +4,6 @@ University of Portsmouth, M40095 Data Engineering & AI – Group Coursework 1 (2
 
 A PostgreSQL database for a fictional estate agency: branches, agents, owners, properties for sale and rent, clients and their requirements, viewings, offers and counter-offers, price history and maintenance requests.
 
-> Private while the coursework is being marked. Teammates will be added and credited here.
-
 ## Contents
 
 | Path | What it is |
