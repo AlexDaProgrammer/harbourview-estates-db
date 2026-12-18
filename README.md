@@ -28,5 +28,5 @@ The script must run on an empty database, since the SERIAL IDs are expected to s
 
 ## Team
 
-- Alex Papanastasiou
-- (teammates to be added)
+- Alex Papanastasiou ([@AlexDaProgrammer](https://github.com/AlexDaProgrammer))
+- [@thisrayzixv](https://github.com/thisrayzixv)
