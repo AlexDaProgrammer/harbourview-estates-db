@@ -33,3 +33,7 @@ The script must run on an empty database, since the SERIAL IDs are expected to s
 - Alex Papanastasiou ([@AlexDaProgrammer](https://github.com/AlexDaProgrammer))
 - [@thisrayzixv](https://github.com/thisrayzixv)
 - [@Zk782](https://github.com/Zk782)
+
+## Copyright
+
+© 2026 [@AlexDaProgrammer](https://github.com/AlexDaProgrammer), [@thisrayzixv](https://github.com/thisrayzixv) and [@Zk782](https://github.com/Zk782). All rights reserved in our original work. This project is public for viewing only. Please don't copy, reuse or submit any part of it without our permission.
