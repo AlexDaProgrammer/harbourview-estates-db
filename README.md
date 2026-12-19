@@ -4,6 +4,8 @@ University of Portsmouth, M40095 Data Engineering & AI – Group Coursework 1 (2
 
 A PostgreSQL database for a fictional estate agency: branches, agents, owners, properties for sale and rent, clients and their requirements, viewings, offers and counter-offers, price history and maintenance requests.
 
+**[Try the live demo](https://alexdaprogrammer.github.io/harbourview-estates-demo/)**: browse the data and run the queries in your browser ([demo code](https://github.com/AlexDaProgrammer/harbourview-estates-demo)).
+
 ## Contents
 
 | Path | What it is |
